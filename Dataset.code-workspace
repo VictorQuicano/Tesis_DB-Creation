@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "path": "."
+    },
+    {
+      "path": "../../../../Datasets/music4all"
+    },
+    {
+      "path": "../../../../Datasets/Music4all-Onion"
+    },
+    {
+      "path": "../../../../5th_Year/IX_SEMESTRER/Investigation/01_LSTM/extrasensory"
+    }
+  ],
+  "settings": {}
+}
